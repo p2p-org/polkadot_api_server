@@ -13,7 +13,7 @@
   "author": "Daniel Magro",
   "license": "Apache-2.0",
   "dependencies": {
-    "@polkadot/api": "^7.8.1",
+    "@polkadot/api": "^17.0.0",
     "@polkadot/api-derive": "^7.8.1",
     "await-timeout": "^1.1.1",
     "configparser": "^0.3.6",
